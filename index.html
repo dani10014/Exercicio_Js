@@ -3,17 +3,27 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="styllesheet" href="main.css">
+    <link rel="stylesheet" href="main.css">
     <title>Verificação</title>
 </head>
 <body>
     <header>
-        <h1>Verificação</h1>
+        <div class="cabecalho">
+            <h1>Verificação</h1>
+        </div>
     </header>
     <main>
-        <div class="cabecalho">
-            <h2>Verificação de maioridade</h2>
+        <div class="container-form">
+            <form class="formulario" id="form">
+                <input type="number" id="numero1" placeholder="Primeiro numero">
+                <input type="number" id="numero2" placeholder="Segundo numero">
+                <button type="submit" id="verificar">Verificar</button>
+                <p id="resultado">
+                Numero <b>1<b> maior que numero <b>2</b>
+                </p>
+            </form>
         </div>
     </main>
 </body>
+<script src="script.js"></script>
 </html>
